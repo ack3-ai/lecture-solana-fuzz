@@ -1,0 +1,12 @@
+[features]
+resolution = false
+
+[programs.localnet]
+buyback = "931g7Vh95rMzYinHbNaKP2Mo5DG8z7ZPhjnw8E19iLCo"
+
+[provider]
+cluster = "localnet"
+wallet = "~/.config/solana/id.json"
+
+[workspace]
+members = ["."]

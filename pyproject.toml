@@ -1,0 +1,14 @@
+[project]
+name = "lecture-solana-fuzz"
+version = "0.1.0"
+requires-python = ">=3.10"
+dependencies = [
+    "wake.sol @ git+https://github.com/ack3-ai/wake.sol@76e8931590c67199d2b50c52cf2076f1af29e2a7",
+]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

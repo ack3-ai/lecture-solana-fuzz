@@ -1,0 +1,8 @@
+/.venv/
+/target/
+/pytypes/
+.wake-sol/
+__pycache__/
+.pytest_cache/
+.env
+fork-cache/
